@@ -1,8 +1,10 @@
 # How to use
 
 ### Movement
-you can move camera with WASD keys on keyboard. To move forward , left , backward , right.  
-Also you can rotate camera with click on map and drag with mouse
+Move camera : Move camera with WASD keys on keyboard. To move forward , left , backward , right.  
+Rotate camera : click on map and drag with mouse.  
+Zoom In/Out : you can zoom in/out with mouse scroll
+
 
 ### Sensor Search
 On the top left you can select Start(From) and End(To) date for sensor data.  
